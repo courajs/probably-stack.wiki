@@ -17,8 +17,6 @@ Since CardStack is early and is really light on documentation, here are some not
 
 
 ## Things
-### [[TODO|Cardstack Todo]]
-
 ### [Demo Cardstack App][demo-app]
 ### Pointing at elasticsearch
 You need to specify the `ELASTICSEARCH` environment variable to `ember serve`:
