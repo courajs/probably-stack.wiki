@@ -28,4 +28,4 @@ Cardstack hub is JSON:API all the way down. `GET /cardstack/content-types` retur
 ```
 - `is-built-in` is a boolean attribute
 - `data-source` is a to-one relationship. A given content type can come from a given data source. If not specified, they come from the default data source (I assume).
-- `fields` is a to-many relationship to the [[fields|Cardstack Fields]] that type has.
+- `fields` is a to-many relationship to the [[fields|Fields]] that type has.
